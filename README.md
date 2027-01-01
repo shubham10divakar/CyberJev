@@ -36,7 +36,7 @@ Please also cite the original datasets you use (listed in `DATA.md`).
 
 | | |
 |---|---|
-| **Package** | `cyberjev` 0.1.0 (`pip install cyberjev`) |
+| **Package** | `cyberjev` 0.1.1 (`pip install cyberjev`) |
 | **Default weights** | `v0.1` from [`sdmlai/cyber-jev`](https://huggingface.co/sdmlai/cyber-jev), downloaded on first use (CC-BY-NC-4.0) |
 | **Paper** | [NGCST 2(4), 159–174, 2026](https://doi.org/10.62762/NGCST.2026.358984) |
 | **Python** | 3.10+ |

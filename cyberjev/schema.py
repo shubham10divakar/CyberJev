@@ -2,7 +2,7 @@
 
 import re
 from dataclasses import dataclass
-from urllib.parse import unquote_plus
+from urllib.parse import unquote, unquote_plus
 
 SCHEMA_VERSION = "0.1"
 
@@ -53,13 +53,26 @@ def _boilerplate(name: str) -> bool:
     return name in BOILERPLATE_HEADERS or name.startswith(("sec-ch-", "sec-fetch-"))
 
 
+def _form_body(header_lines: list[str], body: str) -> bool:
+    """Whether "+" in the body means a space: only in URL-encoded forms.
+
+    Without a Content-Type, a body is taken as a form unless it starts like JSON or XML.
+    """
+    for h in header_lines:
+        name, _, value = h.partition(":")
+        if name.strip().lower() == "content-type":
+            return value.split(";", 1)[0].strip().lower() == "application/x-www-form-urlencoded"
+    return not body.lstrip().startswith(("{", "[", "<"))
+
+
 def normalize_http(request: str) -> str:
     """Canonical text for an HTTP request or a bare payload. Training data and inference
     both go through this.
 
     A full request ("GET /x HTTP/1.1\nHeader: v\n\nbody") becomes the request line (without
     scheme and host), the non-boilerplate headers, then "body: ...", URL-decoded.
-    Anything else (a bare payload) is just URL-decoded.
+    Anything else (a bare payload) is just URL-decoded. "+" becomes a space except in a body
+    that is not a URL-encoded form (JSON, XML, multipart, ...), where it is literal.
     """
     request = request.replace("\r\n", "\n")
     if not _REQUEST_LINE.match(request):
@@ -71,9 +84,11 @@ def normalize_http(request: str) -> str:
         name, sep, _ = h.partition(":")
         if h.strip() and not (sep and _boilerplate(name)):
             lines.append(h)
+    text = unquote_plus("\n".join(lines))
     if body.strip():
-        lines.append(f"body: {body}")
-    return unquote_plus("\n".join(lines))
+        decode = unquote_plus if _form_body(header_lines, body) else unquote
+        text += "\nbody: " + decode(body)
+    return text
 
 
 _SCHEME = re.compile(r"^[a-z][a-z0-9+.-]*://", re.I)

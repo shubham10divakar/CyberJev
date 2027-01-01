@@ -173,3 +173,17 @@ def test_head_tail_keeps_start_and_end_of_long_inputs(tiny_model_dir):
     short = "admin search"
     assert M._head_tail(tok, "question: q option: o", short, 64) == short     # fits: unchanged
     assert M.load_tokenizer(str(tiny_model_dir)).cyberjev_truncation == "head"  # default
+
+
+def test_normalize_http_plus_in_body():
+    def body(ctype, text):
+        head = "POST /a?q=x+y HTTP/1.1" + (f"\nContent-Type: {ctype}" if ctype else "")
+        out = normalize_http(f"{head}\n\n{text}")
+        assert out.startswith("POST /a?q=x y HTTP/1.1")
+        return out.split("\nbody: ", 1)[1]
+
+    assert body("application/json; charset=utf-8", '{"x": "1+1%27"}') == '{"x": "1+1\'"}'
+    assert body("text/xml", "<a>1+1</a>") == "<a>1+1</a>"
+    assert body("application/x-www-form-urlencoded; charset=utf-8", "x=1+1") == "x=1 1"
+    assert body(None, "x=1+1") == "x=1 1"
+    assert body(None, '{"x": "1+1"}') == '{"x": "1+1"}'

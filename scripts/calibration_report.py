@@ -69,10 +69,12 @@ def main():
     ap.add_argument("--model", default="runs/cyber-jev-v5-l6")
     ap.add_argument("--data", default="data")
     ap.add_argument("--device", default=None)
+    ap.add_argument("--backend", default="torch", choices=["torch", "onnx"],
+                    help="onnx = the int8 file, on CPU")
     ap.add_argument("--out", required=True, help="path prefix, e.g. results/calibration_v5_l6")
     args = ap.parse_args()
 
-    d = Decider.from_pretrained(args.model, device=args.device, backend="torch")
+    d = Decider.from_pretrained(args.model, device=args.device, backend=args.backend)
     report = {}
     for set_name, (folder, fname) in SETS.items():
         exs = by_decision(read_jsonl(Path(folder.format(data=args.data)) / fname))

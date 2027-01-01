@@ -1,7 +1,11 @@
 # Changelog
 
-## Unreleased
+## 0.1.1 (2027-01-01)
 
+- Fixed: a literal `+` in a request body that is not a URL-encoded form (JSON, XML, multipart,
+  ...) was turned into a space before scoring. Query strings, form bodies, prompts and URLs are
+  unchanged. Weights `v0.1` and the committed data splits predate this fix; rebuilding the data
+  with this version changes the affected rows.
 - Paper published: *Next-Generation Computing Systems and Technologies* 2(4), 159–174 (2026),
   [doi:10.62762/NGCST.2026.358984](https://doi.org/10.62762/NGCST.2026.358984). Citation added to the README,
   `DATA.md`, `CITATION.cff` and the package links.
