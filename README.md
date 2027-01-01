@@ -5,12 +5,14 @@
 [![Monthly downloads](https://static.pepy.tech/badge/cyberjev/month)](https://pepy.tech/project/cyberjev)
 [![Python](https://img.shields.io/pypi/pyversions/cyberjev.svg)](https://pypi.org/project/cyberjev/)
 [![Weights on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20weights-sdmlai%2Fcyber--jev-yellow)](https://huggingface.co/sdmlai/cyber-jev)
+[![Paper](https://img.shields.io/badge/paper-10.62762%2FNGCST.2026.358984-blue)](https://doi.org/10.62762/NGCST.2026.358984)
 [![Code licence](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](https://github.com/shubham10divakar/CyberJev/blob/main/LICENSE)
 
 | | |
 |---|---|
 | **Package** | `cyberjev` 0.1.0 (`pip install cyberjev`) |
 | **Default weights** | `v0.1` from [`sdmlai/cyber-jev`](https://huggingface.co/sdmlai/cyber-jev), downloaded on first use (CC-BY-NC-4.0) |
+| **Paper** | [NGCST 2(4), 159–174, 2026](https://doi.org/10.62762/NGCST.2026.358984) |
 | **Python** | 3.10+ |
 | **Status** | research preview |
 
@@ -100,14 +102,23 @@ Data sources, licences and attribution:
 
 ## Citation
 
-A paper describing Cyber-Jev is **in preparation**. Until it is out, cite this repository:
+If you use Cyber-Jev, please cite the paper (open access, CC BY 4.0):
+
+> Divakar, S., & Priyadarshini, R. (2026). Cyber-Jev: A Calibrated Typed-Decision Cross-Encoder
+> for Application-Layer Security Checks under Out-of-Domain Evaluation. *Next-Generation
+> Computing Systems and Technologies*, 2(4), 159–174.
+> https://doi.org/10.62762/NGCST.2026.358984
 
 ```bibtex
-@misc{cyberjev2026,
-  title  = {Cyber-Jev: a small calibrated decision model for application-layer security checks},
-  author = {Subham},
-  year   = {2026},
-  note   = {Paper in preparation. Code and data: https://github.com/shubham10divakar/CyberJev}
+@article{divakar2026cyberjev,
+  title   = {Cyber-Jev: A Calibrated Typed-Decision Cross-Encoder for Application-Layer Security Checks under Out-of-Domain Evaluation},
+  author  = {Divakar, Subham and Priyadarshini, Rojalina},
+  journal = {Next-Generation Computing Systems and Technologies},
+  volume  = {2},
+  number  = {4},
+  pages   = {159--174},
+  year    = {2026},
+  doi     = {10.62762/NGCST.2026.358984}
 }
 ```
 

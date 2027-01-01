@@ -48,6 +48,7 @@ cyber-jev = "cyberjev.__main__:main"
 Homepage = "https://github.com/shubham10divakar/CyberJev"
 Repository = "https://github.com/shubham10divakar/CyberJev"
 Issues = "https://github.com/shubham10divakar/CyberJev/issues"
+Paper = "https://doi.org/10.62762/NGCST.2026.358984"
 Model = "https://huggingface.co/sdmlai/cyber-jev"
 
 [tool.hatch.version]

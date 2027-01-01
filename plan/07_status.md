@@ -584,3 +584,7 @@ Mean over 3 seeds:
 - **Paper framing:** "calibrated probabilities" hold in domain; out of domain the probability
   *ranking* supports triage but thresholds need recalibration on target-like data. Next test:
   fit the calibration on `data_val` (out-of-domain, never test) and re-check held-out ECE.
+
+## Paper published (2026-12-31)
+
+[doi:10.62762/NGCST.2026.358984](https://doi.org/10.62762/NGCST.2026.358984); citation added to the repo.

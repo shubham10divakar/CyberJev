@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use Cyber-Jev, please cite the paper below."
+title: "Cyber-Jev"
+type: software
+authors:
+  - family-names: Divakar
+    given-names: Subham
+  - family-names: Priyadarshini
+    given-names: Rojalina
+repository-code: "https://github.com/shubham10divakar/CyberJev"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Cyber-Jev: A Calibrated Typed-Decision Cross-Encoder for Application-Layer Security Checks under Out-of-Domain Evaluation"
+  authors:
+    - family-names: Divakar
+      given-names: Subham
+    - family-names: Priyadarshini
+      given-names: Rojalina
+  journal: "Next-Generation Computing Systems and Technologies"
+  volume: 2
+  issue: 4
+  start: 159
+  end: 174
+  year: 2026
+  doi: 10.62762/NGCST.2026.358984
+  url: "https://doi.org/10.62762/NGCST.2026.358984"

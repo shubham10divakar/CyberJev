@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Paper published: *Next-Generation Computing Systems and Technologies* 2(4), 159–174 (2026),
+  [doi:10.62762/NGCST.2026.358984](https://doi.org/10.62762/NGCST.2026.358984). Citation added to the README,
+  `DATA.md`, `CITATION.cff` and the package links.
+
 ## 0.1.0 (2026-09-29)
 
 - First PyPI release as **`cyberjev`** (`pip install cyberjev`). Command `cyberjev`
