@@ -12,7 +12,7 @@ only.
 - **Share-alike / attribution.** Rows from CC-BY, CC-BY-SA and ODC-BY sources remain under
   those terms: attribute the original authors, and share CC-BY-SA-derived rows alike.
 - **Citation.** If you use the built data, please cite the original datasets and the
-  [Cyber-Jev paper](https://doi.org/10.62762/NGCST.2026.358984) (BibTeX in the [README](README.md#citation)).
+  [Cyber-Jev paper](https://doi.org/10.62762/NGCST.2026.358984) (BibTeX in the [README](README.md#paper-and-citation)).
 
 ## `http_attack`
 

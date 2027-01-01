@@ -198,5 +198,5 @@ Working joint model: `runs/cyber-jev-v5-l6` (data v5; seeds s1, s2 exist). Next,
 - *Next-Generation Computing Systems and Technologies* 2(4), 159–174 (2026),
   [doi:10.62762/NGCST.2026.358984](https://doi.org/10.62762/NGCST.2026.358984). Citation added to the
   README, `DATA.md`, `CITATION.cff` and the package links (2027-01-01).
-- To do, only when asked: push; replace the "paper in preparation" text in the Hugging Face model
+- To do, only when asked: replace the "paper in preparation" text in the Hugging Face model
   card; publish a PyPI release so the project page shows the new citation.

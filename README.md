@@ -8,6 +8,32 @@
 [![Paper](https://img.shields.io/badge/paper-10.62762%2FNGCST.2026.358984-blue)](https://doi.org/10.62762/NGCST.2026.358984)
 [![Code licence](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](https://github.com/shubham10divakar/CyberJev/blob/main/LICENSE)
 
+## Paper and citation
+
+If you use Cyber-Jev, please cite the paper (open access, CC BY 4.0):
+
+> Divakar, S., & Priyadarshini, R. (2026). Cyber-Jev: A Calibrated Typed-Decision Cross-Encoder
+> for Application-Layer Security Checks under Out-of-Domain Evaluation. *Next-Generation
+> Computing Systems and Technologies*, 2(4), 159–174.
+> https://doi.org/10.62762/NGCST.2026.358984
+
+```bibtex
+@article{divakar2026cyberjev,
+  title   = {Cyber-Jev: A Calibrated Typed-Decision Cross-Encoder for Application-Layer Security Checks under Out-of-Domain Evaluation},
+  author  = {Divakar, Subham and Priyadarshini, Rojalina},
+  journal = {Next-Generation Computing Systems and Technologies},
+  volume  = {2},
+  number  = {4},
+  pages   = {159--174},
+  year    = {2026},
+  doi     = {10.62762/NGCST.2026.358984}
+}
+```
+
+Please also cite the original datasets you use (listed in `DATA.md`).
+
+## Overview
+
 | | |
 |---|---|
 | **Package** | `cyberjev` 0.1.0 (`pip install cyberjev`) |
@@ -99,30 +125,6 @@ pytest
 
 Data sources, licences and attribution:
 [`DATA.md`](https://github.com/shubham10divakar/CyberJev/blob/main/DATA.md).
-
-## Citation
-
-If you use Cyber-Jev, please cite the paper (open access, CC BY 4.0):
-
-> Divakar, S., & Priyadarshini, R. (2026). Cyber-Jev: A Calibrated Typed-Decision Cross-Encoder
-> for Application-Layer Security Checks under Out-of-Domain Evaluation. *Next-Generation
-> Computing Systems and Technologies*, 2(4), 159–174.
-> https://doi.org/10.62762/NGCST.2026.358984
-
-```bibtex
-@article{divakar2026cyberjev,
-  title   = {Cyber-Jev: A Calibrated Typed-Decision Cross-Encoder for Application-Layer Security Checks under Out-of-Domain Evaluation},
-  author  = {Divakar, Subham and Priyadarshini, Rojalina},
-  journal = {Next-Generation Computing Systems and Technologies},
-  volume  = {2},
-  number  = {4},
-  pages   = {159--174},
-  year    = {2026},
-  doi     = {10.62762/NGCST.2026.358984}
-}
-```
-
-Please also cite the original datasets you use (listed in `DATA.md`).
 
 ## Licence
 
